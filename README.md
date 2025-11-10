@@ -1,45 +1,56 @@
-HOW TO RUN:
-1. REQUIREMENTS:
-    Make sure you have:
-        - Python verion = 3.8 to 3.12
-        - Jupyter Notebook/ VS Code with Jupyter extension
-        - Installed Libraries -
-                pip install -r req.txt
+# Mixar Assignment
 
-2. PROJECT STRUCTURE:
-    Mixar_Assignment/
-    |
-    ├── Problem Statement.pdf
-    |
-    ├── 8samples/                  # Folder with input .obj mesh files
-    ├── scr/
-    │   ├── Task1.ipynb            # Mesh loading and visualisation
-    │   ├── Task2.ipynb            # Normalization & Quantization
-    │   ├── Task3.ipynb            # Reconstruction & Error analysis
-    │
-    ├── Results/
-    |   ├──normalize/              # Normalize mesh outputs
-    |   |   ├── MinMax/
-    |   |   ├── UnitSphere/
-    |   |
-    │   ├── Quantize/              # Quantized mesh outputs
-    |   |   ├── MinMax/
-    |   |   ├── UnitSphere/
-    |   |
-    │   ├── Plots/                 # Saved error comparison plots
-    |
-    ├── req.txt                    # All the python lib list
-    │
-    └── README.md
+## 🧠 How to Run
+
+### 1. Requirements
+
+Make sure you have the following:
+
+- **Python version:** 3.8 to 3.12  
+- **Environment:** Jupyter Notebook or VS Code with the Jupyter extension  
+- **Required Libraries:**  
+  Install all dependencies using:
+  ```bash
+  pip install -r req.txt
+
+
+# PROJECT STRUCTURE:
+
+Mixar_Assignment/
+│
+├── Problem Statement.pdf
+│
+├── 8samples/                  # Folder with input .obj mesh files
+│
+├── src/
+│   ├── Task1.ipynb            # Mesh loading and visualization
+│   ├── Task2.ipynb            # Normalization & Quantization
+│   ├── Task3.ipynb            # Reconstruction & Error analysis
+│
+├── Results/
+│   ├── normalize/             # Normalized mesh outputs
+│   │   ├── MinMax/
+│   │   ├── UnitSphere/
+│   │
+│   ├── Quantize/              # Quantized mesh outputs
+│   │   ├── MinMax/
+│   │   ├── UnitSphere/
+│   │
+│   ├── Plots/                 # Saved error comparison plots
+│
+├── req.txt                    # Python library list
+│
+└── README.md
+
 
 
 3. WORK FLOW AND OBSERVATIONS:
-RUN TASK 1 - It loads the mesh and verifies that all .obj files load correctly
+RUN TASK 1 - It Loads the mesh and verify that all .obj file loads correctly
     OBSERVATION-
         The code is successfully able to show the mesh to us
 
-RUN TASK 2 - The code contains 2 methods of normalisation:
-            MinMax: We bring the coordinates of all the vertices here in range of (0,1) using
+RUN TASK 2 - The code contain 2 methods of normalization:
+            MinMax : We bring the coordinates of all the vertices here in range of (0,1) using
                 Formula: x' = (x – x_min) / (x_max – x_min)
                 x = og vertex
                 x_min and x_max = min and max vertex across all points
