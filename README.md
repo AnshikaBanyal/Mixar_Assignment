@@ -20,28 +20,27 @@ Mixar_Assignment/
 │
 ├── Problem Statement.pdf
 │
-├── 8samples/                  # Folder with input .obj mesh files
+├── 8samples/ # Folder with input .obj mesh files
 │
 ├── src/
-│   ├── Task1.ipynb            # Mesh loading and visualization
-│   ├── Task2.ipynb            # Normalization & Quantization
-│   ├── Task3.ipynb            # Reconstruction & Error analysis
+│ ├── Task1.ipynb # Mesh loading and visualization
+│ ├── Task2.ipynb # Normalization & Quantization
+│ ├── Task3.ipynb # Reconstruction & Error analysis
 │
 ├── Results/
-│   ├── normalize/             # Normalized mesh outputs
-│   │   ├── MinMax/
-│   │   ├── UnitSphere/
-│   │
-│   ├── Quantize/              # Quantized mesh outputs
-│   │   ├── MinMax/
-│   │   ├── UnitSphere/
-│   │
-│   ├── Plots/                 # Saved error comparison plots
+│ ├── normalize/ # Normalized mesh outputs
+│ │ ├── MinMax/
+│ │ ├── UnitSphere/
+│ │
+│ ├── Quantize/ # Quantized mesh outputs
+│ │ ├── MinMax/
+│ │ ├── UnitSphere/
+│ │
+│ ├── Plots/ # Saved error comparison plots
 │
-├── req.txt                    # Python library list
+├── req.txt # Python library list
 │
 └── README.md
-
 
 
 3. WORK FLOW AND OBSERVATIONS:
