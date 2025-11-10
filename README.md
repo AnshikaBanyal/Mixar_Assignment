@@ -13,7 +13,7 @@ HOW TO RUN:
     |
     ├── 8samples/                  # Folder with input .obj mesh files
     ├── scr/
-    │   ├── Task1.ipynb            # Mesh loading and visualization
+    │   ├── Task1.ipynb            # Mesh loading and visualisation
     │   ├── Task2.ipynb            # Normalization & Quantization
     │   ├── Task3.ipynb            # Reconstruction & Error analysis
     │
@@ -34,12 +34,12 @@ HOW TO RUN:
 
 
 3. WORK FLOW AND OBSERVATIONS:
-RUN TASK 1 - It Loads the mesh and verify that all .obj file loads correctly
+RUN TASK 1 - It loads the mesh and verifies that all .obj files load correctly
     OBSERVATION-
         The code is successfully able to show the mesh to us
 
-RUN TASK 2 - The code contain 2 methods of normalization:
-            MinMax : We bring the coordinates of all the vertices here in range of (0,1) using
+RUN TASK 2 - The code contains 2 methods of normalisation:
+            MinMax: We bring the coordinates of all the vertices here in range of (0,1) using
                 Formula: x' = (x – x_min) / (x_max – x_min)
                 x = og vertex
                 x_min and x_max = min and max vertex across all points
